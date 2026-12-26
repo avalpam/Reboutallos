@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta content="text/html; charset=ISO-8859-1" http-equiv="content-type">
+  <title>contacto</title>  
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<ul class="menu-horizontal">
+
+  <li><a href="index.html">Inicio</a></li>
+  <li><a href="astro.html">Astronom&iacutea</a></li>
+  <li><a href="libros.html">Libros</a></li>
+  <li><a href="musica.html">M&uacutesica</a></li>
+  <li><a href="fisica.html">F&amp;iacutesica y Qu&iacutemica</a></li>
+  <li><a href="taller.html">Taller</a></li>
+  <li><a href="enlaces.html">Enlaces</a></li>
+  <li><a href="contacto.html">Contacto</a></li>
+</ul>
+
+<h1> &iquestAlguna sugerencia?</h1>
+ <!-- Contenedor del Formulario de Contacto -->
+<div class="contacto-container">
+    <h3>Contacta con nosotros</h3>
+    <!-- Reemplaza "TU_EMAIL_AQUÍ" por tu correo de reboutallos.com (ej. info@reboutallos.com) -->
+    <form action="https://formspree.io/f/xqpaqepb"" method="POST" class="contacto-form">
+        
+        <div class="form-group">
+            <label for="nombre">Nombre Completo</label>
+            <input type="text" id="nombre" name="name" required placeholder="Tu nombre...">
+        </div>
+
+        <div class="form-group">
+            <label for="email">Correo Electr&oacutenico</label>
+            <input type="email" id="email" name="_replyto" required placeholder="tu@email.com">
+        </div>
+
+        <div class="form-group">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="message" rows="4" required placeholder="Escribe tu mensaje aqu&iacute..."></textarea>
+        </div>
+
+        <!-- Campo Anti-Bot oculto (Honeypot) para evitar spam sin usar Captchas molestos -->
+        <input type="text" name="_gotcha" style="display:none">
+
+        <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+    </form>
+</div>
+
+<!-- Estilos CSS (Puedes mover esto a tu archivo .css si lo prefieres) -->
+<style>
+    .contacto-container {
+        max-width: 500px;
+        margin: 30px auto;
+        padding: 20px;
+        background: #f9f9f9;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        font-family: Arial, sans-serif;
+    }
+    .contacto-container h3 {
+        margin-top: 0;
+        color: #333;
+        text-align: center;
+    }
+    .form-group {
+        margin-bottom: 15px;
+    }
+    .form-group label {
+        display: block;
+        margin-bottom: 5px;
+        color: #666;
+        font-size: 14px;
+    }
+    .form-group input, .form-group textarea {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        box-sizing: border-box;
+        font-size: 14px;
+    }
+    .form-group input:focus, .form-group textarea:focus {
+        border-color: #007bff;
+        outline: none;
+    }
+    .btn-enviar {
+        width: 100%;
+        padding: 12px;
+        background-color: #007bff;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+    .btn-enviar:hover {
+        background-color: #0056b3;
+    }
+</style>
+</body>
+</html>

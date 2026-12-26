@@ -1,0 +1,45 @@
+ 
+ .menu-horizontal {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex; /* Alineación horizontal */
+  background-color: #333;
+}
+
+.menu-horizontal li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 24px 30px;
+  text-decoration: none;
+}
+
+.menu-horizontal li a:hover {
+  background-color: #111;
+}
+
+.obras
+{
+		text-align: center;
+    color: red; 
+    font-size: 44px;
+ }
+ .titulo
+{
+		text-align: center;
+    color: brown; 
+    font-size: 22px;
+ }
+ 
+h1 {
+  text-align: center;
+  color: brown;
+  font: arial;
+  font-size:77px;
+{
+  
+.table-container {
+    display: flex;
+    justify-content: center;
+}
